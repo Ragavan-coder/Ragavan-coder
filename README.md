@@ -19,6 +19,12 @@ status:   learning, building, shipping
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
+## 🧊 The Core
+
+<img src="./assets/core3d.svg" width="100%" alt="3D cube, security, cloud and data stack, and rotating globe"/>
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
 ## ⚔️ Arsenal
 
 <div align="center">
@@ -41,6 +47,8 @@ status:   learning, building, shipping
 ## 📡 Live Telemetry
 
 <div align="center">
+
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph"/>
 
 <img src="https://streak-stats.demolab.com?user=Ragavan-codeR&background=0c0a0d&border=ff5400&ring=ff7b00&fire=ffc300&currStreakLabel=ff8c00&sideLabels=ffb000&currStreakNum=ffffff&sideNums=ffffff&dates=a8a29e" alt="GitHub streak"/>
 
